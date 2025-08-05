@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Application (Windows)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "& 'c:\\Program Files\\LOVE\\lovec.exe' .",
+            "cwd": "${workspaceFolder}/dist",
+            "preLaunchTask": "Build Application"
+        },
+        {
+            "name": "Launch Application (macOS)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "/Applications/love.app/Contents/MacOS/love .",
+            "cwd": "${workspaceFolder}/dist",
+            "preLaunchTask": "Build Application"
+        },
+        {
+            "name": "Launch Application (Linux)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "love .",
+            "cwd": "${workspaceFolder}/dist",
+            "preLaunchTask": "Build Application"
+        }
+    ]
+}
